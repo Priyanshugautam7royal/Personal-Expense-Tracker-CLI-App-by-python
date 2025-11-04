@@ -1,0 +1,3 @@
+300,food,kha liya 
+7888,rents,house rent
+500,EMI,Car 
